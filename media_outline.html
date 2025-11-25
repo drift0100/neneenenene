@@ -1,0 +1,227 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Semester Aftermath - Outline & Promos</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'DM Sans', sans-serif;
+                background-color: #EEEEEE;
+                color: #4a4a4a;
+            }
+            h1, h2, h3 {
+                font-family: 'Playfair Display', serif;
+            }
+            /* Custom Palette Classes */
+            .bg-brand-dark { background-color: #777C6D; }
+            .bg-brand-sage { background-color: #B7B89F; }
+            .bg-brand-gray { background-color: #CBCBCB; }
+            .bg-brand-light { background-color: #EEEEEE; }
+            
+            .text-brand-dark { color: #777C6D; }
+            .text-brand-sage { color: #B7B89F; }
+            
+            /* Smooth fade for tab switching */
+            .fade-in {
+                animation: fadeIn 0.5s ease-in-out;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            /* Custom scrollbar for better visibility on the outline */
+            .outline-scroll {
+                max-height: 55vh;
+                overflow-y: auto;
+            }
+        </style>
+    </head>
+    <body class="min-h-screen flex flex-col">
+
+        <!-- Navigation / Header -->
+        <nav class="bg-brand-dark text-white py-6 shadow-md">
+            <div class="container mx-auto px-6 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <!-- Simple Mic Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-[#EEEEEE]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                    </svg>
+                    <span class="text-2xl font-bold tracking-wide">The Semester Aftermath</span>
+                </div>
+                <a href="index.html" class="px-4 py-2 text-sm font-semibold rounded-full bg-brand-sage text-brand-dark hover:bg-brand-sage/80 transition-colors shadow-md">
+                    ← Back to Home
+                </a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="flex-grow container mx-auto px-4 py-12 max-w-5xl">
+            
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl text-brand-dark mb-2">Episode Content Hub</h1>
+                <p class="text-lg text-gray-600">See what's coming up and grab our promotional assets.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Left Column: Stream Outline -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-brand-sage outline-scroll">
+                        <h2 class="text-2xl text-brand-dark mb-6 flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                            </svg>
+                            Weekly Stream Outline
+                        </h2>
+                        
+                        <div class="space-y-0 relative border-l-2 border-brand-gray ml-3">
+                            <!-- Timeline Item 1 -->
+                            <div class="mb-8 ml-6 relative">
+                                <div class="absolute -left-9 mt-1.5 w-6 h-6 rounded-full bg-brand-sage border-4 border-white"></div>
+                                <h3 class="font-bold text-lg text-gray-800">Intro & Warmup</h3>
+                                <span class="text-sm text-brand-dark font-semibold">00:00 - 10:00</span>
+                                <p class="text-sm text-gray-600 mt-1">Host introductions and opening thoughts on the week's news.</p>
+                            </div>
+
+                            <!-- Timeline Item 2 -->
+                            <div class="mb-8 ml-6 relative">
+                                <div class="absolute -left-9 mt-1.5 w-6 h-6 rounded-full bg-brand-dark border-4 border-white"></div>
+                                <h3 class="font-bold text-lg text-gray-800">Main Topic: The Grind and the Crash: Why Students Are Hitting the Wall</h3>
+                                <span class="text-sm text-brand-dark font-semibold">10:00 - 45:00</span>
+                                <p class="text-sm text-gray-600 mt-1">A deep dive into student burnout, mental health, and the pressure cooker of modern academia.</p>
+                            </div>
+
+                            <!-- Timeline Item 3 -->
+                            <div class="mb-8 ml-6 relative">
+                                <div class="absolute -left-9 mt-1.5 w-6 h-6 rounded-full bg-brand-gray border-4 border-white"></div>
+                                <h3 class="font-bold text-lg text-gray-800">Community Feedback</h3>
+                                <span class="text-sm text-brand-dark font-semibold">45:00 - 1:00:00</span>
+                                <p class="text-sm text-gray-600 mt-1">Reading listener questions and sharing advice on coping mechanisms.</p>
+                            </div>
+
+                            <!-- Timeline Item 4 -->
+                            <div class="ml-6 relative">
+                                <div class="absolute -left-9 mt-1.5 w-6 h-6 rounded-full bg-brand-sage border-4 border-white"></div>
+                                <h3 class="font-bold text-lg text-gray-800">Outro & Next Week's Teaser</h3>
+                                <span class="text-sm text-brand-dark font-semibold">1:00:00 - End</span>
+                                <p class="text-sm text-gray-600 mt-1">Final thoughts and a sneak peek at our next topic on 2NY Media.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Promo Material (Toggleable) -->
+                <div class="lg:col-span-7">
+                    
+                    <!-- Tab Navigation -->
+                    <div class="flex gap-4 mb-6 justify-center lg:justify-start">
+                        <button onclick="switchTab('video')" id="btn-video" class="px-6 py-3 rounded-full font-bold transition-all shadow-md bg-brand-dark text-white ring-2 ring-offset-2 ring-offset-[#EEEEEE] ring-[#777C6D]">
+                            Promotional Video
+                        </button>
+                        <button onclick="switchTab('poster')" id="btn-poster" class="px-6 py-3 rounded-full font-bold transition-all shadow-md bg-white text-gray-600 hover:bg-brand-sage hover:text-white">
+                            Official Poster
+                        </button>
+                    </div>
+
+              
+                
+<div class="lg:col-span-7">
+                
+    </div>
+
+    <div id="video-container" class="fade-in bg-white p-4 rounded-xl shadow-xl border border-brand-gray">
+        <div class="aspect-video w-full rounded-lg overflow-hidden">
+             <video class="w-full h-full video-player" controls preload="metadata">
+                <source src="https://www.youtube.com/watch?v=QiwjpHPev7w" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <div id="poster-container" class="hidden fade-in bg-white p-4 rounded-xl shadow-xl border border-brand-gray">
+        <div class="aspect-[3/4] w-full bg-brand-gray rounded-lg relative overflow-hidden group">
+            <img 
+                src="/584383956_846669887949789_4070325423322985239_n.jpg" 
+                alt="Promotional Poster" 
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+        </div>
+        <div class="mt-4 flex justify-between items-center">
+            <span class="text-sm text-gray-500">Official Promotional Poster</span>
+            <a href="URL_TO_POSTER_DOWNLOAD" class="text-sm text-brand-dark font-bold hover:underline flex items-center gap-1">
+                Download 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+</div>
+</div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-brand-dark text-white py-8 mt-8">
+            <div class="container mx-auto px-4 text-center">
+                <div class="flex justify-center gap-6 mb-4">
+                    <a href="#" class="hover:text-brand-sage transition-colors">Facebook</a>
+                    <a href="#" class="hover:text-brand-sage transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-brand-sage transition-colors">Youtube</a>
+                </div>
+                <p class="text-sm opacity-60">&copy; 2025 The Semester Aftermath Podcast produced by 2NY Media. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script>
+            // Script to handle tab switching for Video/Poster
+            function switchTab(tabName) {
+                const videoContainer = document.getElementById('video-container');
+                const posterContainer = document.getElementById('poster-container');
+                
+                const btnVideo = document.getElementById('btn-video');
+                const btnPoster = document.getElementById('btn-poster');
+
+                // Active button classes
+                const activeClasses = ['bg-brand-dark', 'text-white', 'ring-2', 'ring-offset-2', 'ring-offset-[#EEEEEE]', 'ring-[#777C6D]'];
+                // Inactive button classes
+                const inactiveClasses = ['bg-white', 'text-gray-600', 'hover:bg-brand-sage', 'hover:text-white', 'ring-0', 'ring-offset-0', 'ring-[#777C6D]'];
+
+                if (tabName === 'video') {
+                    // Show Video, Hide Poster
+                    videoContainer.classList.remove('hidden');
+                    posterContainer.classList.add('hidden');
+
+                    // Update Button Styles
+                    btnVideo.classList.add(...activeClasses);
+                    btnVideo.classList.remove(...inactiveClasses);
+
+                    btnPoster.classList.remove(...activeClasses);
+                    btnPoster.classList.add(...inactiveClasses);
+                } else {
+                    // Show Poster, Hide Video
+                    posterContainer.classList.remove('hidden');
+                    videoContainer.classList.add('hidden');
+
+                    // Update Button Styles
+                    btnPoster.classList.add(...activeClasses);
+                    btnPoster.classList.remove(...inactiveClasses);
+
+                    btnVideo.classList.remove(...activeClasses);
+                    btnVideo.classList.add(...inactiveClasses);
+                }
+            }
+            
+            // Initialize the first view
+            document.addEventListener('DOMContentLoaded', () => {
+                switchTab('video');
+            });
+        </script>
+    </body>
+    </html>
